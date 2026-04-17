@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 102">
+  <path d="M6 42h72v54H6z" style="fill:none;stroke:#231f20;stroke-width:12px"></path>
+  <path d="M18 42V30C18 16.75 28.75 6 42 6s24 10.75 24 24v12" style="fill:none;stroke-linecap:round;stroke:#231f20;stroke-width:12px"></path>
+  <path d="M42 60v21" style="stroke:#231f20;stroke-width:12px;fill:#fff"></path>
+  <circle cx="42" cy="63" r="9" style="fill:#231f20"></circle>
+</svg>

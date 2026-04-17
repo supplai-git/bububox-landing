@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="Boards" viewBox="0 0 114.38 102">
+  <defs>
+    <style>.cls-2{stroke-linecap:round;fill:none;stroke:#231f20;stroke-linejoin:round;stroke-width:12px}</style>
+  </defs>
+  <path d="M57.38 96h9c13.25 0 24-10.75 24-24v-3l15-6-15-27v-6c0-13.25-10.75-24-24-24H45.19C23.55 6 6 23.55 6 45.19c0 12.69 6.03 23.97 15.38 31.13v25.64" style="fill:none;stroke:#231f20;stroke-linejoin:round;stroke-width:12px"></path>
+  <circle cx="72.38" cy="42" r="6" style="fill:#231f20"></circle>
+  <path d="M39.38 28.5v27M52.88 42h-27M48.93 32.45l-19.1 19.1M48.93 51.55l-19.1-19.1" class="cls-2"></path>
+</svg>

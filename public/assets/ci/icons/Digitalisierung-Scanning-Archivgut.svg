@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="Boards" viewBox="0 0 114.03 102">
+  <defs>
+    <style>.cls-1{fill:#fff;stroke:#231f20;stroke-width:12px}</style>
+  </defs>
+  <path d="M15 96h84" class="cls-1"></path>
+  <path d="m107.72 6 .28 57H6V6h101.72z" style="fill:none;stroke-linecap:round;stroke:#231f20;stroke-width:12px"></path>
+  <path d="M57 60v36" class="cls-1"></path>
+</svg>
