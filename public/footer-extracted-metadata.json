@@ -1,0 +1,42 @@
+{
+  "version": 3,
+  "source": "https://bububox.ch",
+  "selectors": [
+    "footer"
+  ],
+  "extractedAt": "2026-04-17T07:22:38.597Z",
+  "elements": [
+    {
+      "selector": "footer",
+      "height": 900,
+      "width": 1440,
+      "position": "relative",
+      "zIndex": "auto",
+      "backgroundColor": "rgb(0, 0, 0)",
+      "topEdge": {
+        "backgroundColor": "rgb(0, 0, 0)"
+      },
+      "bottomEdge": {
+        "backgroundColor": "rgb(0, 0, 0)"
+      },
+      "waves": [],
+      "hasWaveDecoration": false
+    }
+  ],
+  "behaviors": {
+    "stickyHeader": false,
+    "scrollTransition": false,
+    "mobileMenu": false,
+    "jsGenerated": false,
+    "details": {
+      "stickyHeader": null,
+      "scrollTransition": null,
+      "mobileMenu": null
+    }
+  },
+  "assemblyHints": {
+    "navHeight": null,
+    "footerTopColor": null,
+    "lastSectionMustMatch": null
+  }
+}

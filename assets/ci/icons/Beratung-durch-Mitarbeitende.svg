@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="Boards" viewBox="0 0 105 102">
+  <defs>
+    <style>.cls-1{fill:none;stroke:#231f20;stroke-width:12px}</style>
+  </defs>
+  <circle cx="52.5" cy="31.5" r="25.5" class="cls-1"></circle>
+  <path d="M6 102v-9c0-13.25 10.75-24 24-24h45c13.25 0 24 10.75 24 24v9" class="cls-1"></path>
+</svg>

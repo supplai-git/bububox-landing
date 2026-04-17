@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extracted: header from https://bububox.ch</title>
+<style>
+/* Extracted CSS rules (original cascade preserved) */
+@font-face { font-family: maaxbold; font-style: normal; font-weight: 400; src: url("/fonts/205TF-Maax-Bold.woff") format("woff"), url("/fonts/205TF-Maax-Bold.woff2") format("woff2"); }
+@font-face { font-family: maaxmedium; font-style: normal; font-weight: 400; src: url("/fonts/205TF-Maax-Medium.woff") format("woff"), url("/fonts/205TF-Maax-Medium.woff2") format("woff2"); }
+*, ::after, ::before { --tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgba(59,130,246,.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; }
+*, ::after, ::before { border: 0px solid rgb(229, 231, 235); box-sizing: border-box; }
+a { color: inherit; text-decoration: inherit; }
+button, input, optgroup, select, textarea { font-feature-settings: inherit; color: inherit; font-family: inherit; font-size: 100%; font-variation-settings: inherit; font-weight: inherit; letter-spacing: inherit; line-height: inherit; margin: 0px; padding: 0px; }
+button, select { text-transform: none; }
+button, input:where([type="button"]), input:where([type="reset"]), input:where([type="submit"]) { appearance: button; background-color: transparent; background-image: none; }
+menu, ol, ul { list-style: none; margin: 0px; padding: 0px; }
+[role="button"], button { cursor: pointer; }
+audio, canvas, embed, iframe, img, object, svg, video { display: block; vertical-align: middle; }
+[hidden]:where(:not([hidden="until-found"])) { display: none; }
+.absolute { position: absolute; }
+.relative { position: relative; }
+.sticky { position: sticky; }
+.right-0 { right: 0px; }
+.top-0 { top: 0px; }
+.top-full { top: 100%; }
+.z-10 { z-index: 10; }
+.z-\[100\] { z-index: 100; }
+.mb-3 { margin-bottom: 0.75rem; }
+.mb-blockSmallMobile { margin-bottom: 10px; }
+.ml-3\.5 { margin-left: 0.875rem; }
+.ml-auto { margin-left: auto; }
+.mr-2 { margin-right: 0.5rem; }
+.mr-blockSmall { margin-right: 25px; }
+.mt-auto { margin-top: auto; }
+.flex { display: flex; }
+.hidden { display: none; }
+.h-\[30px\] { height: 30px; }
+.h-\[55px\] { height: 55px; }
+.h-\[5px\] { height: 5px; }
+.h-\[calc\(100svh-55px\)\] { height: calc(-55px + 100svh); }
+.h-full { height: 100%; }
+.w-1\/2 { width: 50%; }
+.w-\[30px\] { width: 30px; }
+.w-full { width: 100%; }
+.-translate-y-\[12px\] { --tw-translate-y: -12px; }
+.-translate-y-\[12px\], .translate-y-0 { transform: translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y)); }
+.translate-y-\[12px\] { --tw-translate-y: 12px; }
+.translate-y-\[12px\], .translate-y-blockLargeMobile { transform: translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y)); }
+.rotate-\[135deg\], .transform { transform: translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y)); }
+.flex-col { flex-direction: column; }
+.flex-wrap { flex-wrap: wrap; }
+.items-end { align-items: flex-end; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.border-y { border-top-width: 1px; }
+.border-b, .border-y { border-bottom-width: 1px; }
+.border-white { --tw-border-opacity: 1; border-color: rgb(255 255 255/var(--tw-border-opacity,1)); }
+.bg-black { --tw-bg-opacity: 1; background-color: rgb(0 0 0/var(--tw-bg-opacity,1)); }
+.bg-current { background-color: currentcolor; }
+.bg-red { --tw-bg-opacity: 1; background-color: rgb(250 79 25/var(--tw-bg-opacity,1)); }
+.bg-white { --tw-bg-opacity: 1; background-color: rgb(255 255 255/var(--tw-bg-opacity,1)); }
+.p-blockSmallMobile { padding: 10px; }
+.px-blockSmallMobile { padding-left: 10px; padding-right: 10px; }
+.pb-blockSmallMobile { padding-bottom: 10px; }
+.font-maaxbold { font-family: maaxbold, sans-serif; }
+.text-lg { font-size: 2rem; line-height: 2rem; }
+.text-md { font-size: 1.25rem; line-height: 1.375rem; }
+.leading-\[0\] { line-height: 0; }
+.text-black { --tw-text-opacity: 1; color: rgb(0 0 0/var(--tw-text-opacity,1)); }
+.text-red { --tw-text-opacity: 1; color: rgb(250 79 25/var(--tw-text-opacity,1)); }
+.text-white { --tw-text-opacity: 1; color: rgb(255 255 255/var(--tw-text-opacity,1)); }
+.opacity-0 { opacity: 0; }
+.opacity-100 { opacity: 1; }
+.transition { transition-duration: 0.15s; transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+.transition-all { transition-duration: 0.15s; transition-property: all; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+.transition-opacity { transition-duration: 0.15s; transition-property: opacity; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+.delay-500 { transition-delay: 0.5s; }
+.duration-500 { transition-duration: 0.5s; }
+body:not(.home) a { transition-duration: 0.15s; transition-property: all; transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+@media (min-width: 768px) {
+body:not(.home) a:hover { --tw-text-opacity: 1; color: rgb(250 79 25/var(--tw-text-opacity,1)); }
+}
+body:not(.home) a:not(.logo) svg { margin-bottom: 1px; }
+body:not(.home) .site-footer a::after, body:not(.home) a:not(.logo) svg { display: inline-block; height: 0.58em; width: 0.58em; }
+@media (min-width: 768px) {
+body:not(.home) nav a:hover { --tw-text-opacity: 1; color: rgb(0 0 0/var(--tw-text-opacity,1)); }
+}
+.headroom { transition: transform 0.2s linear; will-change: transform; }
+.site-header svg { height: 100%; width: auto; }
+.last\:mb-0:last-child { margin-bottom: 0px; }
+.focus\:outline-none:focus { outline: transparent solid 2px; outline-offset: 2px; }
+.group:hover .group-hover\:text-black { --tw-text-opacity: 1; color: rgb(0 0 0/var(--tw-text-opacity,1)); }
+@media (min-width: 768px) {
+.md\:w-1\/2 { width: 50%; }
+.md\:p-blockLargeMobile, .md\:p-blockSmall { padding: 25px; }
+.md\:px-blockLargeMobile, .md\:px-blockSmall { padding-left: 25px; padding-right: 25px; }
+.md\:pb-blockLargeMobile, .md\:pb-blockSmall { padding-bottom: 25px; }
+.md\:text-lgTablet { font-size: 1.875rem; line-height: 1.875rem; }
+}
+@media (min-width: 1024px) {
+.lg\:flex { display: flex; }
+.lg\:hidden { display: none; }
+.lg\:h-\[110px\] { height: 110px; }
+.lg\:h-\[12px\] { height: 12px; }
+.lg\:h-\[60px\] { height: 60px; }
+.lg\:h-auto { height: auto; }
+.lg\:w-\[80px\] { width: 80px; }
+.lg\:-translate-y-\[24px\] { --tw-translate-y: -24px; }
+.lg\:-translate-y-\[24px\], .lg\:translate-y-\[24px\] { transform: translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y)); }
+.lg\:translate-y-\[24px\] { --tw-translate-y: 24px; }
+.lg\:border-y-0 { border-bottom-width: 0px; border-top-width: 0px; }
+.lg\:p-blockSmall { padding: 25px; }
+.lg\:text-lgDesktop { font-size: 3.75rem; line-height: 3.625rem; }
+}
+
+/* Reset for standalone rendering */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0; background: #fff; }
+.extraction-spacer { height: 250px; background: #F0F0F0; display: flex; align-items: center; justify-content: center; color: #999; font-size: 16px; font-family: sans-serif; }
+</style>
+</head>
+<body>
+<div class="extraction-spacer">[ extracted: header ]</div>
+<header @click.outside="navOpen = false;" class="site-header font-maaxbold flex w-full h-[55px] lg:h-[110px] relative z-[100] sticky top-0 headroom headroom--top headroom--not-bottom">
+	<div class="w-1/2 flex flex-col p-blockSmallMobile md:px-blockLargeMobile lg:p-blockSmall bg-white" :class="navOpen ? 'bg-red lg:bg-white text-white lg:text-black' : 'bg-white'">
+		<div class="w-1/2 h-full">
+		<a class="logo" href="/"><svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 2000 441.5">
+  <title>Bububox</title>
+  <g>
+    <path fill="currentColor" d="M744.6,193.7c-19.3,0-37.8,4.4-55,12.9l-5.7,2.8V0h-73.6v203h-149.3v114.9c-.5,27-22.7,48.9-49.6,48.9s-47.6-20.2-49.5-45.8h-.1v-3.9s0-113.9,0-113.9h-73.6v115.6c.5,32.6,13.5,63.2,36.6,86.1,23.2,22.9,54,35.6,86.6,35.6s63.4-12.6,86.6-35.6c23.2-22.9,36.2-53.5,36.6-86.1v-1.1s0-.6,0-.6v-40.4h75.7v159.2h69.9l.6-16.9,6.1,4.1c14.5,9.7,31.4,15.6,48.8,16.9h.3s.3,0,.3,0c.6,0,1.1,0,1.7,0h.4s.4,0,.4,0c.6,0,1.2,0,1.8,0,.5,0,.9,0,1.4,0h.3s.6,0,.6,0c.6,0,1.1,0,1.7,0,68,0,123.3-55.3,123.3-123.3s-55.3-123.3-123.3-123.3ZM742.9,367.6c-29.2,0-52.9-23.1-52.9-51.4s23.8-51.4,52.9-51.4,52.9,23.1,52.9,51.4-23.8,51.4-52.9,51.4Z"></path>
+    <path fill="currentColor" d="M1144.9,276.3h0v-73.6h-73.6v114.9c-.5,27-22.8,48.9-49.6,48.9s-47.6-20.2-49.5-45.8h-.1v-3.9s0-113.9,0-113.9h-73.6v115.6c.5,32.6,13.5,63.2,36.6,86.1,23.2,22.9,54,35.6,86.6,35.6s63.4-12.6,86.6-35.6c23.2-22.9,36.2-53.5,36.6-86.1v-1.1s0-.6,0-.6v-40.4Z"></path>
+    <path fill="currentColor" d="M134.3,193.8c-19.3,0-37.8,4.4-55,12.9l-5.7,2.8V0H0v435.8h69.9l.6-16.9,6.1,4.1c14.5,9.7,31.4,15.6,48.8,16.9h.3s.3,0,.3,0c.6,0,1.1,0,1.7,0h.4s.4,0,.4,0c.6,0,1.2,0,1.8,0,.5,0,.9,0,1.4,0h.3s.6,0,.6,0c.6,0,1.1,0,1.7,0,68,0,123.3-55.3,123.3-123.3s-55.3-123.3-123.3-123.3ZM132.5,367.6c-29.2,0-52.9-23.1-52.9-51.4s23.8-51.4,52.9-51.4,52.9,23.1,52.9,51.4-23.8,51.4-52.9,51.4Z"></path>
+  </g>
+  <path fill="currentColor" d="M1606.6,193.4c-68.1,0-123.3,55.2-123.3,123.3s55.2,123.3,123.3,123.3,123.3-55.2,123.3-123.3-55.2-123.3-123.3-123.3ZM1606.1,367.6c-28.4,0-51.4-23.1-51.4-51.4s23.1-51.4,51.4-51.4,51.4,23.1,51.4,51.4-23.1,51.4-51.4,51.4Z"></path>
+  <path fill="currentColor" d="M1952.1,441.5l-76.9-76.9-76.8,76.8-47.9-47.9,76.8-76.8-76.7-76.7,47.9-47.9,76.7,76.7,76.8-76.8,47.9,47.9-76.8,76.8,76.9,76.9-47.9,47.9Z"></path>
+  <path fill="currentColor" d="M1331.7,193.8c-19.3,0-37.8,4.4-55,12.9l-5.7,2.8V0h-73.6v435.8h69.9l.6-16.9,6.1,4.1c14.5,9.7,31.4,15.6,48.8,16.9h.3s.3,0,.3,0c.6,0,1.1,0,1.7,0h.4s.4,0,.4,0c.6,0,1.2,0,1.8,0,.5,0,.9,0,1.4,0h.3s.6,0,.6,0c.6,0,1.1,0,1.7,0,68,0,123.3-55.3,123.3-123.3s-55.3-123.3-123.3-123.3ZM1329.9,367.6c-29.2,0-52.9-23.1-52.9-51.4s23.8-51.4,52.9-51.4,52.9,23.1,52.9,51.4-23.8,51.4-52.9,51.4Z"></path>
+</svg></a>
+		</div>
+	</div>
+	<div class="group lg:hover:bg-red w-1/2 text-white h-full flex flex-wrap bg-black" :class="navOpen ? 'bg-red' : 'bg-black'">
+		<div class="px-blockSmallMobile md:px-blockSmall flex items-center w-full">
+			<nav class="sub-nav text-md hidden lg:flex h-full leading-[0] items-end pb-blockSmallMobile md:pb-blockSmall">
+				<div class="items-center flex">
+					<a class="mr-blockSmall" target="_blank" href="https://kundenportal.bububox.ch/">Kunden-Login <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 199.63"><path d="M38.39 47.9V0H200v161.24h-48.26V83.73L35.47 199.64 0 164.17 116.64 47.9H38.39Z" fill="currentColor"></path></svg></a>
+																																																																								<a class="transition-all first:mx-2 mr-2 text-red group-hover:text-black" :class="navOpen ? '!text-black' : ''" href="https://bububox.ch/">
+								D
+							</a>
+																																																																																									<a class="transition-all first:mx-2 mr-2" :class="navOpen ? '' : ''" href="https://bububox.ch/en/">
+								E
+							</a>
+																<a class="transition-all ml-3.5 mr-2" href="kontakt">
+						Kontakt
+					</a>
+				</div>
+			</nav>
+			<button @click="navOpen = !navOpen" class="flex ml-auto items-center space-x-2 focus:outline-none">
+				<div class="w-[30px] h-[30px] lg:w-[80px] lg:h-[60px] flex items-center justify-center relative">
+					<span x-bind:class="navOpen ? 'translate-y-0 rotate-45' : '-translate-y-[12px] lg:-translate-y-[24px]'" class="transform transition w-full h-[5px] lg:h-[12px] bg-current absolute -translate-y-[12px] lg:-translate-y-[24px]"></span>
+					<span x-bind:class="navOpen ? 'opacity-0' : 'opacity-100'" class="transform transition w-full h-[5px] lg:h-[12px] bg-current absolute opacity-100"></span>
+					<span x-bind:class="navOpen ? 'translate-y-0 -rotate-45' : 'translate-y-[12px] lg:translate-y-[24px]'" class="transform transition w-full h-[5px] lg:h-[12px] bg-current absolute translate-y-[12px] lg:translate-y-[24px]"></span>
+				</div>
+			</button>
+		</div>
+	</div>
+		<nav x-show="navOpen" x-collapse.duration.400ms="" class="z-10 absolute top-full w-full md:w-1/2 right-0 main-nav bg-red text-white flex flex-col w-full" style="display: none; height: 0px; overflow: hidden;" hidden="">
+		<div class="flex flex-col h-[calc(100svh-55px)] lg:h-auto">
+			<ul class="opacity-0 text-lg md:text-lgTablet lg:text-lgDesktop w-full flex flex-col p-blockSmallMobile md:p-blockSmall transition-opacity duration-500 border-y border-white lg:border-y-0" x-bind:class="navOpen ? 'opacity-100' : 'opacity-0'">
+									<li class="mb-3 last:mb-0">
+						<a href="https://bububox.ch/unser-angebot">Unser Angebot</a>
+					</li>
+									<li class="mb-3 last:mb-0">
+						<a href="https://bububox.ch/sicherheit-datenschutz">Sicherheit &amp; Datenschutz</a>
+					</li>
+									<li class="mb-3 last:mb-0">
+						<a href="https://bububox.ch/unsere-loesungen">Lösungen &amp; Referenzen</a>
+					</li>
+									<li class="mb-3 last:mb-0">
+						<a href="https://bububox.ch/ueber-uns">Über Bububox</a>
+					</li>
+							</ul>
+			<nav class="opacity-0 transition-opacity duration-500 delay-500 flex mt-auto sub-nav text-lg lg:hidden p-blockSmallMobile md:p-blockLargeMobile text-white" x-bind:class="navOpen ? 'opacity-100' : 'opacity-0'">
+				<div class="flex flex-col">
+					<a class="mb-blockSmallMobile target=" _blank"="" href="https://kundenportal.bububox.ch/">Kunden-Login <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 199.63"><path d="M38.39 47.9V0H200v161.24h-48.26V83.73L35.47 199.64 0 164.17 116.64 47.9H38.39Z" fill="currentColor"></path></svg></a>
+					<a class="mb-blockSmallMobile" href="kontakt">
+						Kontakt
+					</a>
+					<div>
+																																																																								<a class="mr-2 text-black" href="https://bububox.ch/">D</a>
+																																																																																									<a class="mr-2 " href="https://bububox.ch/en/">E</a>
+																</div>
+				</div>
+			</nav>
+		</div>
+	</nav>
+	</header>
+
+<script>
+/* Auto-detected interactive behaviors — extract-element.cjs v3 */
+document.addEventListener('DOMContentLoaded', function() {
+  // Sticky header: scroll transition
+  (function() {
+    var header = document.querySelector('header');
+    if (!header) return;
+    var threshold = 50;
+    function onScroll() {
+      if (window.scrollY > threshold) {
+        header.classList.add('headroom--not-top');
+        header.classList.add('headroom--unpinned');
+        header.classList.remove('headroom--top');
+      } else {
+        header.classList.remove('headroom--not-top');
+        header.classList.remove('headroom--unpinned');
+        header.classList.add('headroom--top');
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+});
+</script>
+</body>
+</html>

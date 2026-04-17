@@ -1,0 +1,423 @@
+{
+  "meta": {
+    "source": "https://bububox.ch",
+    "extractedAt": "2026-04-17",
+    "language": "de-CH",
+    "secondaryLanguage": "en",
+    "siteGenerator": "SEOmatic",
+    "ogSiteName": "Bububox"
+  },
+  "navigation": [
+    { "label": "Startseite", "url": "https://bububox.ch/", "purpose": "Homepage with hero, stats, section teasers" },
+    { "label": "Unser Angebot", "url": "https://bububox.ch/unser-angebot", "purpose": "Services: archiving, digitization, consulting" },
+    { "label": "Sicherheit & Datenschutz", "url": "https://bububox.ch/sicherheit-datenschutz", "purpose": "Certifications, security concepts, FINMA compliance" },
+    { "label": "Loesungen & Referenzen", "url": "https://bububox.ch/unsere-loesungen", "purpose": "Industry solutions, case studies" },
+    { "label": "Ueber Bububox", "url": "https://bububox.ch/ueber-uns", "purpose": "Company history, team, vision/mission, sustainability" },
+    { "label": "Kontakt", "url": "https://bububox.ch/kontakt", "purpose": "Contact form, personal contacts" },
+    { "label": "Weitere Information", "url": "https://bububox.ch/beilagen", "purpose": "AGB, certificates, FINMA conformity, references PDFs" },
+    { "label": "Datenschutzerklaerung", "url": "https://bububox.ch/datenschutzerklaerung", "purpose": "Privacy policy" },
+    { "label": "Kunden-Login", "url": "https://kundenportal.bububox.ch/", "purpose": "Customer portal (external)" }
+  ],
+  "hero": {
+    "headline": {
+      "de": "Wir archivieren, lagern und digitalisieren Ihre Dokumente",
+      "en": "We Archive"
+    },
+    "body": {
+      "de": "Bububox bietet Ihnen umfassende Dienstleistungen rund um die Archivierung von Dokumenten und Gegenstaenden sowie deren Digitalisierung. Wir sorgen fuer eine professionelle Registratur, klare Struktur und sorgfaeltige Organisation Ihrer Unterlagen. Dabei garantieren wir eine sichere Lagerung nach fachlichen Qualitaetsstandards. Unsere Raeume im Zuercher Oberland erfuellen hohe Sicherheitsanforderungen und bieten maximale Zuverlaessigkeit. Dank persoenlichem Kontakt sowie flexiblen Ansaetzen garantieren wir Ihnen massgeschneiderte Loesungen, die durch Schweizer Qualitaetsgarantie ueberzeugen. Unsere langjaehrige Erfahrung von ueber 80 Jahren und unser Expertenwissen machen uns zu einem verlaesslichen Partner.",
+      "en": "Bububox offers you comprehensive services related to the archiving of documents and objects, as well as their digitization. We ensure professional registration, clear structure, and careful organization of your documents. We guarantee secure storage according to professional quality standards. Our facilities in Zurich Oberland meet high security requirements and offer maximum reliability. Thanks to our personal service and flexible approaches, we guarantee you tailor-made solutions that convince through Swiss quality assurance. Our extensive experience of over 80 years and our expertise make us a reliable partner."
+    },
+    "subHeadline": {
+      "de": "Sicherheit, Datenschutz & Schweizer Qualitaetsgarantie",
+      "en": "Security, data protection & Swiss quality guarantee"
+    },
+    "subBody": {
+      "de": "Wir bieten massgeschneiderte Archivloesungen, die hoechsten Sicherheits- und Qualitaetsstandards entsprechen, damit Ihre Daten nicht nur geschuetzt, sondern auch jederzeit zugaenglich bleiben.",
+      "en": "We offer bespoke archiving solutions that meet the highest security and quality standards, ensuring that your data is not only protected but also remains accessible at all times."
+    },
+    "metaDescription": "Sichere Dokumenten Archivierung im Raum Zuerich, Schweiz: Dokumenten Lagerung, Akten-Digitalisierung, Abruf/Scanning on Demand und zertifizierte Prozesse",
+    "heroImage": "https://bububox.ch/files/Bububox/_wideSmall/sichere-Archivierung-von-Archivalien-Dokumenten.jpeg"
+  },
+  "services": {
+    "coreServices": [
+      {
+        "name": { "de": "Physisches Archivieren von Dokumenten", "en": "Archiving of Physical Documents" },
+        "icon": "https://bububox.ch/files/Icons/physische-Archivierung.svg"
+      },
+      {
+        "name": { "de": "Digitalisieren von Archivgut", "en": "Document Digitization" },
+        "icon": "https://bububox.ch/files/Icons/Digitalisierung-Scanning-Archivgut.svg"
+      },
+      {
+        "name": { "de": "Beratung rund um die Archivierung", "en": "Records Management Consulting" },
+        "icon": "https://bububox.ch/files/Icons/Beratung-durch-Mitarbeitende.svg"
+      }
+    ],
+    "process": {
+      "analyse": {
+        "de": "Im ersten Schritt erfassen und analysieren wir Ihre individuellen Beduerfnisse und Herausforderungen. Bei Bedarf pruefen wir Ihren Bestand und entwickeln ein passendes Ordnungskonzept sowie einen Registraturplan. Dabei beziehen wir immer die spezifischen Anforderungen Ihres Betriebs und Ihrer Branche mit ein.",
+        "en": "First, we capture and analyze your individual needs and challenges. If necessary, we assess your inventory and develop a suitable records organization system and records schedule. We always consider the specific requirements of your business and industry."
+      },
+      "loesungen": {
+        "de": [
+          "Registratur und Erschliessung von Dossiers",
+          "Fachgerechte Archivierung von Dokumenten",
+          "Optimierung von Prozessen, Datenmanagement, Schnittstellen, Sicherheit",
+          "Lagerung von Archivgut ueber einen individuellen Zeitraum, logistische Prozesse, sichere, fachgerechte Verpackung sowie Transport der Archivalien",
+          "Dokumentenabrufe mittels Scanning on Demand",
+          "Digitalisierung von Grossvolumen von Dokumenten",
+          "Fachgerechte Vernichtung ueber unsere Partner"
+        ],
+        "en": [
+          "Registering and archival description of dossiers",
+          "Professional archiving of documents",
+          "Optimization of processes, data management, interfaces, and security",
+          "Storage of archives for a specific period, logistical processes, secure and professional packaging, and transport of archival materials",
+          "Document retrieval with scanning on demand",
+          "Large-volume document scanning",
+          "Professional document destruction through our partners"
+        ]
+      },
+      "realisierung": {
+        "de": "Bei der Umsetzung von Archivprojekten stehen Ihre individuellen Beduerfnisse im Mittelpunkt. Ob wir die Aufgaben vollstaendig uebernehmen, gemeinsam mit Ihnen umsetzen oder Partner einbeziehen, unser Ansatz bleibt flexibel und kundenorientiert.",
+        "en": "When implementing archiving projects, your individual needs are at the forefront. Whether we take over the tasks entirely, work together with you, or involve partners, our approach remains flexible and customer-focused."
+      }
+    },
+    "strengths": [
+      {
+        "title": { "de": "Massgeschneiderte Loesungen", "en": "Tailored Solutions" },
+        "description": { "de": "Individuelle Anpassung an Ihre Anforderungen beim Archivieren von Dokumenten.", "en": "Custom adaptation to your requirements in document archiving." },
+        "icon": "https://bububox.ch/files/Icons/individuelle-Dienstleistungen.svg"
+      },
+      {
+        "title": { "de": "Fachkompetenz", "en": "Expertise" },
+        "description": { "de": "Archivarische und logistische Expertise kombiniert mit umfassendem Know-how.", "en": "Archival and logistical expertise combined with comprehensive know-how." },
+        "icon": "https://bububox.ch/files/Icons/Fachkompetenz-durch-Mitarbeitende.svg"
+      },
+      {
+        "title": { "de": "Erfahrung & Infrastruktur", "en": "Experience & Infrastructure" },
+        "description": { "de": "Ueber 80 Jahre Erfahrung und passende Infrastruktur fuer verschiedene Sicherheitsstandards.", "en": "Over 80 years of experience and suitable infrastructure for various security standards." },
+        "icon": "https://bububox.ch/files/Icons/Datensicherheit-und-Datschutz.svg"
+      },
+      {
+        "title": { "de": "Zertifizierungen", "en": "Certifications" },
+        "description": { "de": "Qualitaetsmanagementsystem ISO 9001, Datenschutzmanagementsystem GoodPriv@cy.", "en": "Quality Management System ISO 9001, Data Privacy Management System GoodPriv@cy." },
+        "icon": "https://bububox.ch/files/Icons/Zertifikate.svg"
+      }
+    ]
+  },
+  "security": {
+    "certifications": [
+      {
+        "name": "ISO 9001:2015",
+        "description": {
+          "de": "Qualitaetsmanagementsystem nach ISO 9001:2015, jaehrlich extern ueberprueft. Geschaeftsprozesse werden laufend angepasst.",
+          "en": "Quality Management System according to ISO 9001:2015, externally reviewed annually. Business processes are continuously adjusted."
+        }
+      },
+      {
+        "name": "GoodPriv@cy:2018",
+        "description": {
+          "de": "Datenschutzguetesiegel. Funktionierendes Datenschutzmanagementsystem. Sicherer Umgang mit Personendaten. Jaehrlich extern auditiert.",
+          "en": "Data protection seal. Functional data protection management system. Secure handling of personal data. Externally audited annually."
+        }
+      },
+      {
+        "name": "FINMA-Konformitaet",
+        "description": {
+          "de": "Konform mit FINMA-Rundschreiben 2018/3 Outsourcing Banken. Nur ueberprueftes Personal mit einwandfreiem Leumund. Vertraulichkeitserklaerung gemaess Bankengesetz Art. 47.",
+          "en": "Compliant with FINMA Circular 2018/3 Outsourcing Banks. Only verified personnel with impeccable reputation. Confidentiality agreement per Banking Act Art. 47."
+        }
+      }
+    ],
+    "securityConcepts": [
+      {
+        "title": { "de": "Sicherheitsarchitektur der Archivraeueme", "en": "Security Architecture of Archive Rooms" },
+        "description": { "de": "Massive Bauweise, optimale Klimabedingungen, modernste Brandschutzvorkehrungen. Einbruchsschutz und videoueberwachte Zugaenge.", "en": "Solid construction, optimal climate conditions, state-of-the-art fire protection. Burglar resistance and video-monitored access." }
+      },
+      {
+        "title": { "de": "IT-Schutz und Datenmanagement", "en": "IT Protection and Data Management" },
+        "description": { "de": "SQL-basierte Datenbank und zertifizierte Rechenzentren in der Schweiz. Regelmaessige Back-ups und Disaster Recovery Management.", "en": "SQL-based database and certified data centers in Switzerland. Regular backups and disaster recovery management." }
+      },
+      {
+        "title": { "de": "Sicherer Transport", "en": "Secure Transport" },
+        "description": { "de": "Verschiedene Sicherheitsstufen von Basislosung bis FINMA-konform mit Begleitpersonen.", "en": "Various security levels from basic to FINMA-compliant with escorts." }
+      },
+      {
+        "title": { "de": "Business Continuity Management", "en": "Business Continuity Management" },
+        "description": { "de": "Betriebswiederaufnahme remote innerhalb von 12 Stunden. Regelmaessige Schulungen.", "en": "Operations resume remotely within 12 hours. Regular training." }
+      }
+    ],
+    "archiveRoomDetails": {
+      "locations": [
+        { "name": "Uster", "rooms": 1, "details": "2. Untergeschoss, ehemaliges Kaeselager" },
+        { "name": "Aathal", "rooms": 5, "details": "1. OG und EG, ehemaliges Lebensmittellager der Armee" },
+        { "name": "Joweid/Rueti", "rooms": 2, "details": "1. OG und EG, altes Textilindustrieareal" }
+      ],
+      "construction": "Stahlbeton, massiv, keine Fenster",
+      "climate": "7-24 Grad C, 40-60% relative Luftfeuchtigkeit, max +/-2 Grad C/24h",
+      "fire": "Automatische Brandmeldeanlagen, Brandschutzklappen, absolutes Feuer-/Rauchverbot",
+      "burglary": "Widerstandsklasse RC3, Zutrittskontrolle (Code + Fingerprint), Videoueberwachung, Alarmanlage",
+      "it": "Hostpoint AG Server (ISO 27001 + FINMA-zertifiziert), duale Datensicherung, SSL/VPN"
+    }
+  },
+  "solutions": {
+    "industries": [
+      { "de": "Banken", "en": "Banks" },
+      { "de": "Anwaltskanzleien", "en": "Law Firms" },
+      { "de": "Ingenieurbueros", "en": "Engineering Offices" },
+      { "de": "Gesundheitswesen (Spitaeler, Pharma)", "en": "Healthcare (Hospitals, Pharma)" },
+      { "de": "Immobiliengesellschaften", "en": "Real Estate Companies" },
+      { "de": "Finanzdienstleister", "en": "Financial Services" },
+      { "de": "Vereine", "en": "Associations" },
+      { "de": "Oeffentlich-rechtliche Institutionen", "en": "Public Sector Institutions" }
+    ],
+    "caseStudies": [
+      {
+        "client": "Amt fuer Jugend und Berufsberatung des Kantons Zuerich (AJB)",
+        "title": { "de": "Zentrale Archivloesung fuer eine dezentrale Organisation", "en": "Centralized Archiving Solution for a Decentralized Organization" },
+        "summary": {
+          "de": "Bububox ermoeglicht dem AJB mit 25 verschiedenen Standorten eine zentrale Archivloesung. Das zentral gefuehrte Verzeichnis ist an jedem der 25 Standorte online zugaenglich.",
+          "en": "Bububox enables the AJB to implement a central archiving solution across 25 different locations. The centrally managed directory is accessible online at each of the 25 locations."
+        },
+        "highlights": [
+          "25 Standorte, ca. 2000 Laufmeter",
+          "Uebernahme seit 2016",
+          "Verschluesseltes Kundenportal",
+          "24h Dossier-Lieferung",
+          "Aufbewahrungsfristen bis zu 100 Jahren"
+        ]
+      },
+      {
+        "client": "Viseca",
+        "title": { "de": "Neuorganisation der externen Archivloesung", "en": "Reorganization of External Archiving Solution" },
+        "summary": {
+          "de": "Viseca definierte in Zusammenarbeit mit Bububox die Archivierungsprozesse neu und zentralisierte die Archivierung bei Bububox.",
+          "en": "Viseca redefined their archiving processes and centralized the archiving with Bububox."
+        },
+        "highlights": [
+          "Holding im Besitz von Schweizer Retail- und Kantonalbanken",
+          "ISO/GoodPriv@cy-zertifiziert",
+          "FINMA-konform",
+          "Herbst 2016 Neuorganisation"
+        ]
+      }
+    ],
+    "referenceClients": [
+      { "name": "AFRY Schweiz AG, Zuerich", "description": "Internationales Consulting und Engineering-Unternehmen" },
+      { "name": "Schulthess Klinik, Zuerich", "description": "Fuehrende orthopaedische Klinik Europas, ueber 1200 Mitarbeitende" },
+      { "name": "Bildungsdirektion/AJB, Kanton Zuerich", "description": "Berufsinformationszentren und Kinder-/Jugendhilfezentren" },
+      { "name": "Viseca, Zuerich", "description": "Bargeldloses Bezahlen, 100% Schweizer Banken" },
+      { "name": "MME | Legal | Tax | Compliance", "description": "Integriertes Anwalts-, Steuer- und Compliance Unternehmen" }
+    ]
+  },
+  "company": {
+    "name": "Bububox",
+    "legalName": "Bububox c/o Bubu AG",
+    "parentCompany": "Bubu AG",
+    "founded": 1941,
+    "generation": "3rd",
+    "type": "Eigentumergefuehrtes Familienunternehmen / KMU",
+    "sisterBrands": [
+      { "name": "Bubu", "url": "https://www.bubu.ch/", "industry": "Grafische Branche" },
+      { "name": "Bookfactory", "url": "https://www.bookfactory.ch/", "industry": "Fotobuchplattform" }
+    ],
+    "vision": {
+      "de": "Archivierung erfordert langfristiges Denken und Handeln. Bei Bububox stehen nicht nur Sicherheit und Qualitaet im Mittelpunkt, sondern auch die Hingabe fuer das, was wir tun. Unsere Loesungen verbinden Vergangenheit und Gegenwart, Tradition und Erneuerung. Wir bewahren nicht nur Ihre Daten, sondern auch das, was diese fuer Sie bedeuten -- sorgfaeltig, achtsam und zuverlaessig.",
+      "en": "Archiving requires long-term thinking and action. At Bububox, not only safety and quality are at the forefront, but also our dedication to what we do. Our solutions connect the past and the present, tradition and renewal. We don't just preserve your data but also what it means to you -- carefully, attentively, and reliably."
+    },
+    "sustainabilityMission": "Wir sind hier und denken weiter",
+    "history": [
+      { "year": 1941, "event": { "de": "Gruendung Bubu AG durch Albert Burkhardt. Uebernahme Buchbinderei C. Fischer, Forchstrasse 51, Zuerich.", "en": "Founding of Bubu AG by Albert Burkhardt. Took over C. Fischer bookbinding at Forchstrasse 51, Zurich." } },
+      { "year": 2010, "event": { "de": "Gruendung archivzuerich. Lizenz von Berner Archiv AG fuer Archivdienstleistungen im Grossraum Zuerich.", "en": "Founding of archivzuerich. License from Berner Archiv AG for archiving services in greater Zurich." } },
+      { "year": 2016, "event": { "de": "Rebranding: aus archivzuerich und archivbern wird archivsuisse.", "en": "Rebranding: archivzuerich and archivbern become archivsuisse." } },
+      { "year": 2025, "event": { "de": "Namenswechsel zu Bububox. Loesung vom Lizenzgeber archivsuisse AG. Neuer Brand: alles aus einer Box.", "en": "Name change to Bububox. Parting from licensor archivsuisse AG. New brand: everything out of one box." } }
+    ]
+  },
+  "team": [
+    {
+      "name": "Christian Burkhardt",
+      "role": { "de": "CEO / Leiter Verkauf Bububox", "en": "CEO / Head of Sales Bububox" },
+      "email": "christian.burkhardt@bubu.ch",
+      "phone": "+41 44 949 44 95",
+      "photo": "https://bububox.ch/files/Mitarbeiter/Christian-Burkhardt.jpg"
+    },
+    {
+      "name": "Monika Knecht",
+      "role": { "de": "CFO / Leiterin Verkauf Bububox Innendienst", "en": "CFO / Head of Internal Sales Bububox" },
+      "email": "monika.knecht@bubu.ch",
+      "phone": "+41 44 949 44 49",
+      "photo": "https://bububox.ch/files/Mitarbeiter/Monika-Knecht.jpg"
+    },
+    {
+      "name": "Tom Ballaman",
+      "role": { "de": "CTO / Leiter Bububox Logistik", "en": "CTO / Head of Logistics Bububox" },
+      "email": "tom.ballaman@bubu.ch",
+      "phone": "+41 44 949 44 78",
+      "photo": "https://bububox.ch/files/Mitarbeiter/Tom-Ballaman.png"
+    },
+    {
+      "name": "Sarah Brandenberger",
+      "role": { "de": "Projektleiterin", "en": "Project Leader" },
+      "email": "sarah.brandenberger@bububox.ch",
+      "phone": "+41 44 940 35 72",
+      "photo": "https://bububox.ch/files/Mitarbeiter/Sarah-Brandenberger.jpg"
+    },
+    {
+      "name": "Necdet Akguel",
+      "role": { "de": "Logistik", "en": "Logistics" },
+      "email": "necdet.akguel@bububox.ch",
+      "phone": "+41 44 940 35 74",
+      "photo": "https://bububox.ch/files/Mitarbeiter/Necdet-Akguel.jpg"
+    },
+    {
+      "name": "Markus Jarkovich",
+      "role": { "de": "Logistik", "en": "Logistics" },
+      "email": "markus.jarkovic@bububox.ch",
+      "phone": "+41 44 940 35 77",
+      "photo": "https://bububox.ch/files/Mitarbeiter/Markus-Jarkovic.jpg"
+    }
+  ],
+  "stats": [
+    { "value": "80+", "label": { "de": "Jahre Erfahrung", "en": "Years of Experience" }, "description": { "de": "Die Bubu AG ist seit ueber 80 Jahren im Grossraum Zuerich verankert und national taetig.", "en": "Bubu AG has been established in the greater Zurich area over 80 years ago and operates nationwide." } },
+    { "value": "Swissness", "label": { "de": "Schweizer Qualitaetsgarantie", "en": "Swiss Quality Guarantee" }, "description": { "de": "Als eigentumergefuehrte Familienfirma stehen wir fuer Qualitaet, Nachhaltigkeit und Swissness.", "en": "As a family-owned business, we stand for quality, sustainability, and Swissness." }, "icon": "https://bububox.ch/files/Icons/Schweizerkreuz.svg" },
+    { "value": "8", "label": { "de": "Archivraeueme", "en": "Archive Facilities" }, "description": { "de": "Wir bewirtschaften 8 Archivraeueme an 3 verschiedenen Standorten.", "en": "We manage 8 archive facilities at 3 different locations." } },
+    { "value": "40", "label": { "de": "Laufkilometer", "en": "Linear Kilometers" }, "description": { "de": "Wir betreuen knapp 40 Laufkilometer Akten in unseren Raeumlichkeiten.", "en": "We manage nearly 40 linear kilometers of files in our facilities." } }
+  ],
+  "testimonials": [],
+  "contact": {
+    "company": "Bububox c/o Bubu AG",
+    "address": {
+      "street": "Isenrietstrasse 21",
+      "zip": "CH-8617",
+      "city": "Moenchaltorf",
+      "country": "Switzerland"
+    },
+    "phone": "+41 44 940 35 70",
+    "email": "info@bububox.ch",
+    "website": "https://bububox.ch",
+    "customerPortal": "https://kundenportal.bububox.ch/",
+    "officeHours": {
+      "monThu": "07:30-12:00, 13:30-17:00",
+      "fri": "07:30-12:00, 13:30-16:00",
+      "closed": "Nationale und kantonale Feiertage"
+    },
+    "personalContacts": [
+      { "name": "Christian Burkhardt", "role": "CEO", "email": "christian.burkhardt@bubu.ch", "phone": "+41 44 949 44 95" },
+      { "name": "Sarah Brandenberger", "role": "Projektleiterin", "email": "sarah.brandenberger@bububox.ch", "phone": "+41 44 940 35 72" }
+    ],
+    "legalLinks": {
+      "impressum": "https://www.bubu.ch/info/impressum/",
+      "datenschutz": "https://bububox.ch/datenschutzerklaerung",
+      "jobs": "https://www.bubu.ch/unternehmen/jobs/"
+    }
+  },
+  "certifications": [
+    {
+      "name": "ISO 9001:2015",
+      "issuer": "SQS",
+      "validity": "16.12.2023 - 15.12.2026",
+      "regNo": "H39563",
+      "pdf": "https://bububox.ch/files/Pdfs-Seite-weitere-Information/ISO-Zertifikat-9001-2015.pdf"
+    },
+    {
+      "name": "GoodPriv@cy:2018",
+      "issuer": "SQS",
+      "validity": "16.12.2023 - 15.12.2026",
+      "regNo": "H40871",
+      "pdf": "https://bububox.ch/files/Pdfs-Seite-weitere-Information/Good-Privacy-Zertifikat.pdf"
+    },
+    {
+      "name": "IQNet (ISO 9001:2015)",
+      "issuer": "IQNet",
+      "validity": "16.12.2023 - 15.12.2026",
+      "regNo": "CH-H39563",
+      "pdf": "https://bububox.ch/files/Pdfs-Seite-weitere-Information/IQNET-Zertifikat.pdf"
+    },
+    {
+      "name": "FINMA-Konformitaet",
+      "issuer": "BDO AG (external auditor)",
+      "lastAudit": "16.12.2020",
+      "lastISOAudit": "11.11.2025",
+      "pdf": "https://bububox.ch/files/Pdfs-Seite-weitere-Information/Konformit%C3%A4tserkl%C3%A4rung_Bububox.pdf"
+    }
+  ],
+  "pricing": {
+    "available": false,
+    "notes": "No public pricing. AGB specify: annual advance billing for archiving, per-effort for additional services, excl. MwSt, annual indexation possible, 18-month minimum contract, 6-month cancellation notice."
+  },
+  "faqs": [],
+  "toneAndVoice": {
+    "formality": "Formal Sie (never Du)",
+    "language": "de-CH (Swiss German conventions)",
+    "ctaLanguage": ["Mehr dazu", "Mehr erfahren", "Kontaktieren Sie uns", "Gerne beantworten wir Ihre Fragen", "Kunden-Login"],
+    "voiceCharacteristics": [
+      "Professional, trustworthy, conservative",
+      "Swiss identity strongly emphasized (Schweizer Qualitaetsgarantie, Swissness)",
+      "Personal service tone (persoenlicher Kontakt, massgeschneiderte Loesungen)",
+      "Long-term partnership language (langfristiges Denken und Handeln, verlaesslicher Partner)",
+      "Heritage/tradition combined with modernity (Tradition und Erneuerung)",
+      "No hype, no superlatives beyond factual claims",
+      "Family business warmth with corporate professionalism"
+    ],
+    "keyThemes": [
+      "Security & compliance (FINMA, ISO, GoodPriv@cy)",
+      "Swiss quality and reliability",
+      "80+ years experience / 3rd generation family business",
+      "Tailored solutions / personal service",
+      "Physical + digital archiving as complete solution (alles aus einer Box)"
+    ]
+  },
+  "images": {
+    "photography": [
+      "https://bububox.ch/files/Bububox/_wideSmall/sichere-Archivierung-von-Archivalien-Dokumenten.jpeg",
+      "https://bububox.ch/files/Bububox/_halfSmall/sichere-Archivierung-von-Archivalien-Dokumenten.jpeg",
+      "https://bububox.ch/files/Bububox/_teaserSmall/organisierte-strukturierte-Archivierung-von-Dokumenten.jpeg",
+      "https://bububox.ch/files/Bububox/_halfSmall/organisierte-strukturierte-Archivierung-von-Dokumenten.jpeg",
+      "https://bububox.ch/files/Bububox/_teaserSmall/sichere-Archivl%C3%B6sungen-mit-Fachkompetenz.jpeg",
+      "https://bububox.ch/files/Bububox/_wideSmall/sichere-Archivl%C3%B6sungen-mit-Fachkompetenz.jpeg",
+      "https://bububox.ch/files/Bububox/_teaserSmall/Notfallkonzept.jpeg",
+      "https://bububox.ch/files/Bububox/_halfSmall/Notfallkonzept.jpeg",
+      "https://bububox.ch/files/Bububox/_teaserSmall/massgescheinderte-L%C3%B6sungen-f%C3%BCr-die-Dokumentenarchiverung.jpeg",
+      "https://bububox.ch/files/Bububox/_halfSmall/massgescheinderte-L%C3%B6sungen-f%C3%BCr-die-Dokumentenarchiverung.jpeg",
+      "https://bububox.ch/files/Bububox/_teaserSmall/zuverl%C3%A4ssige-Archivl%C3%B6sung.jpeg",
+      "https://bububox.ch/files/Bububox/_halfSmall/zuverl%C3%A4ssige-Archivl%C3%B6sung.jpeg",
+      "https://bububox.ch/files/Bububox/_wideSmall/Datenschutz-Datensicherheit_I.jpeg",
+      "https://bububox.ch/files/Bububox/_wideSmall/passende-Ordungssysteme-Struktur-Registratur-Erschliessung.jpeg",
+      "https://bububox.ch/files/Bububox/_wideSmall/zentrale-Archivl%C3%B6sungen.jpeg",
+      "https://bububox.ch/files/Bububox/_wideSmall/Archivierungsprozesse-und-zentrale-Archivl%C3%B6sungen.jpeg",
+      "https://bububox.ch/files/Bububox/_wideSmall/Archivmagzin.jpeg",
+      "https://bububox.ch/files/Bububox/Archivdienstleistungen.jpeg",
+      "https://bububox.ch/files/Bububox/Schritt-in-die-Selbstst%C3%A4ndigkeit.jpeg",
+      "https://bububox.ch/files/_halfSmall/Datenschutz-Datensicherheit.jpg",
+      "https://bububox.ch/files/_teaserSmall/Datenschutz-Datensicherheit.jpg",
+      "https://bububox.ch/files/_halfSmall/L%C3%B6sungen-zum-effizienten-Abruf-von-Dokumenten.jpg",
+      "https://bububox.ch/files/_teaserSmall/L%C3%B6sungen-zum-effizienten-Abruf-von-Dokumenten.jpg",
+      "https://bububox.ch/files/Bubu/_wideSmall/Bububox-ein-Teil-von-Bubu.jpeg",
+      "https://bububox.ch/files/Bubu/_halfSmall/Nachhaltigkeit.jpeg",
+      "https://bububox.ch/files/Bubu/_wideSmall/Nachhaltigkeit.jpeg",
+      "https://bububox.ch/files/Bubu/_teaserSmall/Nachhaltigkeit.jpg",
+      "https://bububox.ch/files/Bubu/Anfaenge-der-Bubu-AG.jpeg",
+      "https://bububox.ch/files/Bubu/Generationen_Geschaeftsleitung_final_test2.jpg"
+    ],
+    "teamPhotos": [
+      "https://bububox.ch/files/Mitarbeiter/Christian-Burkhardt.jpg",
+      "https://bububox.ch/files/Mitarbeiter/Monika-Knecht.jpg",
+      "https://bububox.ch/files/Mitarbeiter/Tom-Ballaman.png",
+      "https://bububox.ch/files/Mitarbeiter/Sarah-Brandenberger.jpg",
+      "https://bububox.ch/files/Mitarbeiter/Necdet-Akguel.jpg",
+      "https://bububox.ch/files/Mitarbeiter/Markus-Jarkovic.jpg"
+    ],
+    "icons": [
+      "https://bububox.ch/files/Icons/Schweizerkreuz.svg",
+      "https://bububox.ch/files/Icons/physische-Archivierung.svg",
+      "https://bububox.ch/files/Icons/Digitalisierung-Scanning-Archivgut.svg",
+      "https://bububox.ch/files/Icons/Beratung-durch-Mitarbeitende.svg",
+      "https://bububox.ch/files/Icons/individuelle-Dienstleistungen.svg",
+      "https://bububox.ch/files/Icons/Fachkompetenz-durch-Mitarbeitende.svg",
+      "https://bububox.ch/files/Icons/Datensicherheit-und-Datschutz.svg",
+      "https://bububox.ch/files/Icons/Zertifikate.svg"
+    ],
+    "favicon": "https://bububox.ch/favicon/favicon-96x96.png"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "version": 3,
+  "source": "https://bububox.ch",
+  "selectors": [
+    "header"
+  ],
+  "extractedAt": "2026-04-17T07:22:14.148Z",
+  "elements": [
+    {
+      "selector": "header",
+      "height": 110,
+      "width": 1440,
+      "position": "sticky",
+      "zIndex": "100",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "topEdge": {
+        "backgroundColor": "rgb(255, 255, 255)"
+      },
+      "bottomEdge": {
+        "backgroundColor": "rgb(250, 79, 25)"
+      },
+      "waves": [
+        {
+          "position": "top",
+          "tagName": "svg",
+          "classes": {},
+          "fillColor": "currentColor",
+          "height": 0
+        }
+      ],
+      "hasWaveDecoration": true
+    }
+  ],
+  "behaviors": {
+    "stickyHeader": true,
+    "scrollTransition": true,
+    "mobileMenu": false,
+    "jsGenerated": true,
+    "details": {
+      "stickyHeader": {
+        "selector": "header",
+        "position": "sticky",
+        "zIndex": "100",
+        "initialBg": "rgba(0, 0, 0, 0)",
+        "initialClasses": "site-header font-maaxbold flex w-full h-[55px] lg:h-[110px] relative z-[100] sticky top-0 headroom headroom--top headroom--not-bottom"
+      },
+      "scrollTransition": {
+        "selector": "header",
+        "scrollThreshold": 50,
+        "addClasses": [
+          "headroom--not-top",
+          "headroom--unpinned"
+        ],
+        "removeClasses": [
+          "headroom--top"
+        ],
+        "styles": {},
+        "parentWrapper": null
+      },
+      "mobileMenu": null
+    }
+  },
+  "assemblyHints": {
+    "navHeight": 110,
+    "footerTopColor": "currentColor",
+    "lastSectionMustMatch": "rgb(255, 255, 255)"
+  }
+}
